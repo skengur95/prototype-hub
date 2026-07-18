@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prototype Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="gate" class="screen">
+    <div class="gate-box">
+      <h1>Prototype Hub</h1>
+      <p class="hint">비밀번호를 입력하세요</p>
+      <form id="gate-form">
+        <input type="password" id="password-input" placeholder="Password" autocomplete="off" autofocus>
+        <button type="submit">입장</button>
+      </form>
+      <p id="gate-error" class="error"></p>
+    </div>
+  </section>
+
+  <section id="list" class="screen hidden">
+    <header>
+      <h1>Prototypes</h1>
+      <button id="logout-btn" class="link-btn">잠금</button>
+    </header>
+    <div id="prototype-list" class="list"></div>
+    <p id="list-error" class="error"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

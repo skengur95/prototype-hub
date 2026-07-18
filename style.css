@@ -1,0 +1,141 @@
+:root {
+  --bg: #0f1115;
+  --card: #1a1d24;
+  --text: #f0f1f3;
+  --muted: #9aa0ab;
+  --accent: #5b8cff;
+  --error: #ff6b6b;
+  --border: #2a2e37;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #16181d;
+    --muted: #6b7280;
+    --accent: #3b6fe0;
+    --error: #d64545;
+    --border: #e3e5e9;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.screen { min-height: 100vh; }
+.hidden { display: none !important; }
+
+/* Gate */
+#gate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.gate-box {
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.gate-box h1 { margin-bottom: 4px; font-size: 1.4rem; }
+.gate-box .hint { color: var(--muted); margin-bottom: 20px; font-size: 0.9rem; }
+
+#gate-form { display: flex; gap: 8px; }
+
+#password-input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+#gate-form button {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.error { color: var(--error); font-size: 0.85rem; margin-top: 12px; min-height: 1.2em; }
+
+/* List */
+#list header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 8px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+#list header h1 { font-size: 1.3rem; margin: 0; }
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.list {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 12px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.card .icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--border);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.card .info { flex: 1; min-width: 0; }
+.card .info .name { font-weight: 600; font-size: 1rem; }
+.card .info .desc { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+.card .info .meta { color: var(--muted); font-size: 0.75rem; margin-top: 6px; }
+
+.card .download {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}

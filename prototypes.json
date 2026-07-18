@@ -1,0 +1,10 @@
+[
+  {
+    "name": "예시 프로토타입",
+    "description": "간단한 설명을 여기 적으세요",
+    "version": "0.1.0",
+    "updatedAt": "2026-07-19",
+    "icon": "",
+    "apkUrl": "https://github.com/yourname/yourrepo/releases/download/v0.1.0/example.apk"
+  }
+]
